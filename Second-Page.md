@@ -1,3 +1,3 @@
-**italic**  
-*italic*  
-__Bold__
+### **italic**  
+## *italic*  
+# __Bold__
